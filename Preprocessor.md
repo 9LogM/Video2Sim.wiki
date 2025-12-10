@@ -1,4 +1,4 @@
-This is the first and most important step: you must correctly record an environment that will be used for reconstruction.
+This is the most important step: you must correctly record an environment that will be used for reconstruction.
 
 **Important Information**
 - **Consistency:** Disable all automatic camera features, including autofocus, auto–white balance, and auto-exposure.
